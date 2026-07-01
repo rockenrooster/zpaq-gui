@@ -1,0 +1,5 @@
+gui/ZpaqGui/bin/
+gui/ZpaqGui/obj/
+.vs/
+*.user
+.codex-tmp-*/
