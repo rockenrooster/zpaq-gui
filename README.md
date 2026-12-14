@@ -4,9 +4,21 @@ A small Windows GUI and right-click menu wrapper for ZPAQ 7.15.
 
 This repo includes the original ZPAQ command-line source and binaries, plus a WinForms front end that can add, extract, list, and test `.zpaq` archives. The GUI can install per-user Explorer context menu entries for files, folders, and `.zpaq` archives.
 
+<p align="center">
+  <img src="docs/images/main-window.png" width="700" alt="The ZPAQ GUI: the archive path, the file list with Add files and Add folder, the action, method, threads and password, Install menu and Remove menu, a progress bar and the output log">
+</p>
+
 ## Quick Start
 
-Run `ZpaqGui.exe`.
+1. Download [`ZpaqGui.exe`](https://github.com/rockenrooster/zpaq-gui/raw/main/ZpaqGui.exe) (Windows x64, needs the
+   [.NET 8 Desktop Runtime](https://dotnet.microsoft.com/download/dotnet/8.0)). The ZPAQ command-line tool is built
+   into it.
+2. Run it, pick an archive, add files or folders, choose an action and press **Run**.
+3. Optional: press **Install menu** to add ZPAQ to Explorer's right-click menu (per user, no administrator rights);
+   **Remove menu** takes it out again.
+
+> Windows may say "Windows protected your PC" the first time, because the file is not signed with a paid
+> certificate. Click **More info**, then **Run anyway**.
 
 From the app you can:
 
